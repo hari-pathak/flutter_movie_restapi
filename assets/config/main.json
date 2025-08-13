@@ -1,0 +1,5 @@
+{
+    "API_KEY": "c9ff56c1e149aaf993675767baa92fe2",
+    "BASE_URL": "https://api.themoviedb.org/3",
+    "BASE_IMAGE_API_URL": "https://image.tmdb.org/t/p/original/"
+}
